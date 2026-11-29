@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in the game doesn't work as it should
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it?
+      description: Where you were in the game and what you did just before.
+      placeholder: |
+        1. Episode I, the funeral hall
+        2. Lit the lamp beside the coffin
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 142, Safari 26.1, ...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Computer or device
+      placeholder: MacBook Pro M1 Pro, Windows laptop with Intel Iris Xe, iPhone 16, ...
+    validations:
+      required: true
+  - type: dropdown
+    id: quality
+    attributes:
+      label: Graphics quality
+      options: ["Auto", "Low", "Medium", "High", "Ultra", "Don't know"]
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag images in here. The browser console (F12) is very helpful for crashes and black screens.
