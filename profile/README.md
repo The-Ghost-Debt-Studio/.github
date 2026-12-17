@@ -1,15 +1,23 @@
 <p align="center">
-  <img src="banner.jpg" alt="The Ghost Debt" width="100%">
+  <img src="banner.jpg" alt="The Ghost Debt (បំណុលខ្មោច) · Episode I: The House of Mourning" width="100%">
 </p>
 
 # The Ghost Debt Studio
 
-We make **The Ghost Debt** (<span lang="km">បំណុលខ្មោច</span>), a first-person horror game set in Cambodia, 1932, that plays in the browser with nothing to install.
+We make **The Ghost Debt** (<span lang="km">បំណុលខ្មោច</span>), a first-person horror game set in Cambodia, 1932. It plays in the browser today; an offline desktop edition for macOS and Windows is planned.
 
-Sora, an illustrator from Phnom Penh, comes home to keep the night watch beside her father's coffin. In 1910 her great-grandfather made a bargain with the guardian of the land, and the family has been paying for it ever since.
+Sora, an illustrator in Phnom Penh, travels home to Kampong Speu for her Uncle Sok's funeral. In 1910 her great-grandfather made a promise to the guardian spirit of the land, and Sok broke it. Now the family has to pay, and a woman in a white dress is waiting by the well.
 
-- **Play Episode I:** https://play.the-ghost-debt.bondeth.site
-- **Website:** https://the-ghost-debt.bondeth.site
-- **Source:** [The-Ghost-Debt-Game](https://github.com/The-Ghost-Debt-Studio/The-Ghost-Debt-Game), built with Babylon.js and WebGPU
+<table>
+<tr>
+  <td width="33%"><img src="ep1-taxi.jpg" alt="The taxi at night on the rainy road to Kampong Speu"></td>
+  <td width="33%"><img src="ep1-funeral.jpg" alt="Uncle Sok's funeral under the stilt house, lit by candles"></td>
+  <td width="33%"><img src="ep1-lamp.jpg" alt="Sora holds a kerosene lamp at the locked gate of the family compound"></td>
+</tr>
+</table>
+
+- **Play Episode I · The House of Mourning:** https://www.the-ghost-debt.online
+- **Website:** https://website.the-ghost-debt.online
+- **Source:** [The-Ghost-Debt-Game](https://github.com/The-Ghost-Debt-Studio/The-Ghost-Debt-Game), built with Babylon.js, WebGPU and TypeScript, in English and Khmer
 
 Found a security problem? Please report it privately; see our [security policy](https://github.com/The-Ghost-Debt-Studio/.github/blob/main/SECURITY.md).
